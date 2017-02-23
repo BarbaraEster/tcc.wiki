@@ -2,6 +2,19 @@
 <p class="tituloCopy"><strong>Muitos personagens próximos ficara estranho?</strong></p>
 <p class="tituloCopy">&nbsp;</p>
 <p class="tituloCopy"><strong>Sobre o GO!</strong></p>
+
+### ****Montagem rascunho de imagem
+
+<!-- CSS Code -->
+<style type="text/css" scoped>
+img.GeneratedImage {
+width:300px;height:225px;margin:10px;border-width:6px;border-color:#000000;border-style:solid;
+}
+</style>
+
+<!-- HTML Code -->
+<img src="https://snag.gy/nP3aEX.jpg" alt="Photo of the Remarkables mountain range in Queenstown, New Zealand." class="GeneratedImage">
+
 <p class="tituloCopy"><strong>1</strong></p>
 <p class="tituloCopy">O Go &eacute; jogado em um tabuleiro quadrado possuindo 19 linhas paralelas eq&uuml;idistantes, que s&atilde;o cruzadas em &acirc;ngulos retos por 19 linhas similares</p>
 <p class="tituloCopy">&nbsp;</p>
